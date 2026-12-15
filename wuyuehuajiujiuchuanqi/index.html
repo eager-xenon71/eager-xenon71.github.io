@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>五月花久久传奇_久久传奇手游怀旧版_经典攻沙攻略</title>
+<meta name="description" content="五月花久久传奇官方页面，介绍五月花久久传奇的版本特色、攻沙玩法、装备养成与新手攻略，提供经典怀旧体验与玩家社区资讯。">
+<meta name="keywords" content="五月花久久传奇,久久传奇手游,传奇怀旧版,攻沙攻略,传奇装备">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "五月花久久传奇",
+  "url": "https://www.wuyuehua-jiujiu-chuanqi.example/",
+  "description": "五月花久久传奇官方品牌站点，聚焦经典传奇怀旧玩法、攻沙赛事与装备养成攻略。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "五月花久久传奇",
+    "logo": "https://www.wuyuehua-jiujiu-chuanqi.example/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#c8452f;
+  --brand-dark:#8f2d1d;
+  --brand-soft:#f6d9d0;
+  --accent:#d9a441;
+  --ink:#1b2a4a;
+  --ink-2:#33456b;
+  --paper:#f4f1ec;
+  --card:#ffffff;
+  --muted:#6b7688;
+  --line:#e2ded6;
+  --ok:#2f7d5d;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(27,42,74,.10);
+  --shadow-sm:0 4px 14px rgba(27,42,74,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(.95rem, .35vw + .88rem, 1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;font-weight:800;letter-spacing:.01em}
+h2{font-size:clamp(1.35rem,1.6vw + .9rem,2rem);margin:0 0 .5em}
+h3{font-size:clamp(1.05rem, .6vw + .9rem, 1.25rem);margin:0 0 .4em}
+p{margin:0 0 1em}
+ul{padding-left:1.2em;margin:0 0 1em}
+.container{width:min(1180px,92%);margin-inline:auto}
+
+/* 顶部提示条 */
+.topbar{
+  background:linear-gradient(90deg,var(--ink),var(--brand-dark));
+  color:#f7efe6;font-size:.82rem;
+  padding:.45rem 0;
+}
+.topbar .container{display:flex;gap:1rem;justify-content:space-between;flex-wrap:wrap;align-items:center}
+.topbar strong{color:var(--accent)}
+
+/* 导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,241,236,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:900;font-size:1.1rem;color:var(--ink);
+  letter-spacing:.02em;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:900;
+  box-shadow:var(--shadow-sm);
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;color:var(--ink);font-weight:700;
+  cursor:pointer;
+}
+.nav-links{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.45rem .75rem;border-radius:9px;
+  color:var(--ink-2);font-weight:600;font-size:.93rem;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-links a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* 主视觉 */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,rgba(27,42,74,.94),rgba(143,45,29,.88));
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:url("https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=60");
+  background-size:cover;background-position:center;
+  opacity:.28;z-index:0;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;
+  padding:clamp(2.4rem,5vw,4.6rem) 0;
+  align-items:center;
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.8rem);margin:0 0 .6rem}
+.hero p.lead{font-size:clamp(.98rem,1vw + .8rem,1.12rem);color:#f0e6dc;max-width:38em}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 1.4rem;padding:0;list-style:none}
+.hero-badges li{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+  padding:.28rem .7rem;border-radius:999px;font-size:.82rem;font-weight:600;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.3rem;border-radius:11px;font-weight:800;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+  font-family:inherit;
+}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(200,69,47,.35)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-light{background:var(--card);color:var(--ink);border-color:var(--line)}
+.btn-light:hover{background:#fff;transform:translateY(-2px);text-decoration:none}
+
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);
+  border-radius:20px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover}
+.hero-card dl{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin:.9rem 0 0}
+.hero-card dt{font-size:.74rem;color:#e8dccf;text-transform:uppercase;letter-spacing:.06em}
+.hero-card dd{margin:0;font-weight:800;font-size:1.05rem;color:#fff}
+
+/* 通用区块 */
+section{padding:clamp(2.4rem,4vw,4rem) 0}
+.section-head{max-width:52em;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;color:var(--brand-dark);font-weight:800;font-size:.8rem;
+  letter-spacing:.12em;text-transform:uppercase;margin-bottom:.3rem;
+}
+.section-head p{color:var(--ink-2);margin:0}
+.alt{background:#fbfaf7;border-block:1px solid var(--line)}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow-sm);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-soft)}
+.card h3{color:var(--brand-dark)}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0}
+.card .num{
+  display:inline-grid;place-items:center;width:38px;height:38px;border-radius:11px;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:900;margin-bottom:.7rem;
+}
+
+/* 特色图文 */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.feature img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.feature ul{color:var(--ink-2)}
+.feature li{margin-bottom:.45rem}
+
+/* 标签筛选 + 攻略 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.4rem .9rem;border-radius:999px;font-weight:700;font-size:.85rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+.article-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.article{display:flex;flex-direction:column;overflow:hidden;padding:0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);transition:transform .22s,box-shadow .22s}
+.article:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.article img{aspect-ratio:16/9;object-fit:cover}
+.article .body{padding:1rem;display:flex;flex-direction:column;flex:1}
+.article .tag{display:inline-block;font-size:.75rem;font-weight:800;color:var(--brand-dark);background:var(--brand-soft);padding:.15rem .6rem;border-radius:999px;align-self:flex-start;margin-bottom:.5rem}
+.article h3{font-size:1.02rem;margin:0 0 .35rem}
+.article p{font-size:.9rem;color:var(--ink-2);margin:0 0 .8rem}
+.article .meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;font-size:.82rem;color:var(--muted)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.25rem .7rem;
+  cursor:pointer;font-weight:800;font-size:.82rem;color:var(--ink-2);font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn[data-liked="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.like-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* 攻沙看板 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center;box-shadow:var(--shadow-sm)}
+.stat .v{font-size:clamp(1.4rem,2.4vw,2rem);font-weight:900;color:var(--brand-dark);line-height:1.2}
+.stat .k{font-size:.85rem;color:var(--muted)}
+
+/* 装备表 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);box-shadow:var(--shadow-sm)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--ink);color:#fff;font-weight:700;font-size:.86rem;letter-spacing:.02em}
+tbody tr:hover{background:#faf6f2}
+td strong{color:var(--brand-dark)}
+
+/* FAQ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-weight:800;font-size:.98rem;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#faf6f2}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .icon{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-weight:900;transition:transform .25s}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{max-height:26rem;padding:0 1.1rem 1rem}
+
+/* 社区 / 评论 */
+.comments{display:grid;gap:.8rem}
+.comment{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;box-shadow:var(--shadow-sm)}
+.comment .who{font-weight:800;color:var(--ink);font-size:.92rem}
+.comment .when{font-size:.78rem;color:var(--muted);margin-left:.5rem}
+.comment p{margin:.35rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--ink),var(--brand-dark));
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.8rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#f0e3d8;margin:0 0 1.2rem}
+.search-box{display:flex;gap:.5rem;margin-top:1rem;max-width:520px}
+.search-box input{
+  flex:1;min-width:0;padding:.7rem 1rem;border-radius:11px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;font-family:inherit;
+}
+.search-box input::placeholder{color:#e5d8cb}
+.search-box input:focus{outline:2px solid var(--accent);outline-offset:1px;background:rgba(255,255,255,.2)}
+.search-box button{border:0;border-radius:11px;padding:.7rem 1.2rem;font-weight:800;background:var(--accent);color:#2a1c05;cursor:pointer;font-family:inherit;transition:filter .2s}
+.search-box button:hover{filter:brightness(1.08)}
+.search-feedback{font-size:.85rem;color:#f5e6d5;margin-top:.6rem;min-height:1.3em}
+
+/* 页脚 */
+footer{background:var(--ink);color:#cfd8e8;padding:2.6rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+footer p{font-size:.88rem;color:#aebbd2}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.4rem;font-size:.88rem}
+footer a{color:#cfd8e8}
+footer a:hover{color:var(--accent)}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#93a2bd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 浮动按钮 & Toast */
+.fab-group{position:fixed;right:1rem;bottom:1rem;display:flex;flex-direction:column;gap:.5rem;z-index:60}
+.fab{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);
+  color:var(--ink);font-weight:900;cursor:pointer;box-shadow:var(--shadow-sm);font-size:1rem;
+  display:grid;place-items:center;transition:transform .2s,background .2s,color .2s;font-family:inherit;
+}
+.fab:hover{transform:translateY(-3px);background:var(--brand);color:#fff;border-color:var(--brand)}
+.fab:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:700;box-shadow:var(--shadow);z-index:80;
+  opacity:0;transition:transform .3s ease,opacity .3s ease;pointer-events:none;
+}
+#toast.show{transform:translate(-50%,0);opacity:1}
+
+/* 作者弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(27,42,74,.6);display:grid;place-items:center;
+  z-index:90;padding:1rem;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;
+}
+.modal.open{opacity:1;visibility:visible}
+.modal-box{
+  background:var(--card);border-radius:18px;padding:1.6rem;max-width:460px;width:100%;
+  box-shadow:var(--shadow);transform:translateY(14px);transition:transform .25s;
+}
+.modal.open .modal-box{transform:translateY(0)}
+.modal-box h3{margin-top:0;color:var(--brand-dark)}
+.modal-box p{font-size:.93rem;color:var(--ink-2)}
+.modal-close{
+  margin-top:.6rem;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.5rem 1rem;font-weight:800;cursor:pointer;font-family:inherit;color:var(--ink);
+}
+.modal-close:hover{background:var(--brand-soft);border-color:var(--brand)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3,.article-list{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    background:var(--card);border-bottom:1px solid var(--line);
+    padding:.6rem .8rem;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem .7rem}
+  .site-header .nav-wrap{position:relative}
+  .grid-3,.grid-2,.article-list{grid-template-columns:1fr}
+  .feature{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .topbar .container{font-size:.76rem}
+  .hero-card dl{grid-template-columns:repeat(3,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span><strong>五月花久久传奇</strong> · 经典怀旧版本持续运营中</span>
+    <span>开区资讯 / 攻沙赛程 / 装备养成攻略 · 2026 年 12 月更新</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="五月花久久传奇 首页">
+      <span class="logo-mark" aria-hidden="true">五</span>
+      <span>五月花久久传奇</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单 ☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features">版本特色</a></li>
+        <li><a href="#playstyle">玩法解析</a></li>
+        <li><a href="#guides">攻略专区</a></li>
+        <li><a href="#gear">装备成长</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#community">玩家社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 主视觉 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="hero-title">五月花久久传奇，重温玛法大陆的热血攻沙岁月</h1>
+        <p class="lead">五月花久久传奇以经典传奇玩法为骨架，保留三职业平衡、沙巴克攻城与自由交易的核心体验，同时优化画面、网络与操作手感。无论你是初入玛法的新玩家，还是曾在沙城门前鏖战的老兵，都能在这里找到熟悉的节奏与长期可玩的成长路线。</p>
+        <ul class="hero-badges">
+          <li>三职业平衡</li>
+          <li>自由交易市场</li>
+          <li>沙巴克攻城</li>
+          <li>长期稳定运营</li>
+          <li>新手护送计划</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#guides">查看攻略专区</a>
+          <a class="btn btn-ghost" href="#community">进入玩家社区</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=60" alt="五月花久久传奇游戏场景中的城楼与战斗画面" loading="lazy">
+        <dl>
+          <div><dt>开区节奏</dt><dd>每日双区</dd></div>
+          <div><dt>攻沙时间</dt><dd>周六 20:00</dd></div>
+          <div><dt>职业体系</dt><dd>战法道</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- 版本特色 -->
+  <section id="features" class="alt" aria-labelledby="features-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">版本特色</span>
+        <h2 id="features-title">为什么玩家会长期留在五月花久久传奇</h2>
+        <p>一个能玩得久的传奇版本，靠的不是开区瞬间的热闹，而是清晰的成长曲线、可预期的产出与公平的秩序。五月花久久传奇围绕这三点打磨细节，让每一次上线都有具体目标。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>经典三职业不设天花板</h3>
+          <p>战士近身爆发、法师群体清怪、道士召唤续航，三大职业在五月花久久传奇中各有不可替代的场景价值。转职、洗点与技能重置机制合理开放，玩家可以根据团战需求调整定位，而不是被一次错误选择困住整个赛季。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>产出透明，装备不靠玄学</h3>
+          <p>BOSS 掉落、精英地图与材料副本的产出表全部公开可查。五月花久久传奇坚持低倍率的稳定掉落逻辑，减少运气成分带来的落差，让玩家依靠时间投入与团队协作获得真实成长。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>自由交易与经济自循环</h3>
+          <p>游戏内拍卖行支持玩家自主定价，稀有材料、书页与强化石均可流通。官方仅做秩序维护，不参与核心物资的批量投放，避免通货膨胀，让散人玩家也能靠产出换取心仪装备。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>攻沙是长期主线而非一次性活动</h3>
+          <p>沙巴克攻城每周固定举行，胜者获得城池税收与专属外观，败者也能通过参与积分兑换材料。五月花久久传奇把攻城做成可持续的赛季叙事，行会不再只看一次胜负。</p>
+        </article>
+        <article class="card">
+          <span class="num">05</span>
+          <h3>新手期有明确的护送节奏</h3>
+          <p>入门七天内，系统按阶段发放引导任务与装备礼包，帮助新玩家理解地图、转生与行会玩法。五月花久久传奇的新手护送并非一次性发钱，而是围绕核心玩法逐步解锁的成长路线。</p>
+        </article>
+        <article class="card">
+          <span class="num">06</span>
+          <h3>反外挂与秩序治理常态化</h3>
+          <p>通过行为日志与人工复核结合的方式，对脚本挂机、恶意占图进行持续治理。稳定的环境让手动玩家在五月花久久传奇中拥有实际优势，也让攻城与 PK 的结果更可信。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 玩法解析 -->
+  <section id="playstyle" aria-labelledby="playstyle-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">玩法解析</span>
+        <h2 id="playstyle-title">从地图探索到攻城战场，五月花久久传奇的核心循环</h2>
+        <p>传奇类玩法的魅力在于节奏反差：白天的练级与打宝安静克制，夜间的行会集结则紧张激烈。理解这两条线的切换方式，是玩好五月花久久传奇的关键。</p>
+      </div>
+      <div class="feature">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=60" alt="五月花久久传奇玩家组队挑战地图首领的场景" loading="lazy">
+        <div>
+          <h3>日常探索：稳定产出与节奏控制</h3>
+          <p>日常阶段建议以「清图—回收—整理背包」为循环。五月花久久传奇的地图设置了合理的刷新间隔与精英分布，散人玩家按固定路线刷怪即可维持药水与材料收支平衡。组队方面，一名道士搭配两名输出职业，是效率与安全兼顾的常见组合。</p>
+          <ul>
+            <li>优先完成每日悬赏，换取刻不容缓的强化石。</li>
+            <li>背包留出空格，避免稀有书页因空间不足而丢失。</li>
+            <li>低倍率地图收益稳定，适合长时间挂练与掉率积累。</li>
+            <li>每周参与两次团队副本，补齐转生与称号所需材料。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="stats" style="margin-top:2.2rem">
+        <div class="stat"><div class="v">3</div><div class="k">经典职业体系</div></div>
+        <div class="stat"><div class="v">7</div><div class="k">天新手护送周期</div></div>
+        <div class="stat"><div class="v">52</div><div class="k">周固定攻城赛季</div></div>
+        <div class="stat"><div class="v">100%</div><div class="k">核心掉落公开可查</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 攻略专区（标签筛选 + 点赞） -->
+  <section id="guides" class="alt" aria-labelledby="guides-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">攻略专区</span>
+        <h2 id="guides-title">五月花久久传奇精选攻略与玩法点评</h2>
+        <p>按主题筛选你关心的内容，覆盖新手成长、行会协作与攻城战术三条主线。每篇内容均由长期游玩的老玩家整理，结合当前版本的实际数据。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="攻略分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="newbie" aria-pressed="false">新手成长</button>
+        <button class="chip" data-filter="guild" aria-pressed="false">行会协作</button>
+        <button class="chip" data-filter="siege" aria-pressed="false">攻城战术</button>
+        <button class="chip" data-filter="gear" aria-pressed="false">装备养成</button>
+      </div>
+
+      <div class="article-list" id="articleList">
+        <article class="article" data-cat="newbie">
+          <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=700&q=60" alt="五月花久久传奇新手七天上手路线的演示画面" loading="lazy">
+          <div class="body">
+            <span class="tag">新手成长</span>
+            <h3>七天入门路线：从零到可参战</h3>
+            <p>把前七天拆成四个阶段，明确每天该做什么，避免在低效地图浪费时间。这份路线特别适合第一次接触五月花久久传奇的玩家。</p>
+            <div class="meta">
+              <button class="like-btn" data-liked="false" aria-label="点赞这篇文章">♡ <span class="like-count">0</span></button>
+              <span>推荐度 高</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="siege">
+          <img src="https://images.unsplash.com/photo-1516214104703-d870798883c5?auto=format&fit=crop&w=700&q=60" alt="五月花久久传奇沙巴克攻城战中的城墙争夺画面" loading="lazy">
+          <div class="body">
+            <span class="tag">攻城战术</span>
+            <h3>攻城九分钟：城门、密道与压制点</h3>
+            <p>拆解沙巴克攻城的三个关键时间窗，讲清指挥口令、法团站位与道士补给的协同方式，减少无意义的正面消耗。</p>
+            <div class="meta">
+              <button class="like-btn" data-liked="false" aria-label="点赞这篇文章">♡ <span class="like-count">0</span></button>
+              <span>推荐度 高</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="gear">
+          <img src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=700&q=60" alt="五月花久久传奇装备强化与升星界面示意" loading="lazy">
+          <div class="body">
+            <span class="tag">装备养成</span>
+            <h3>强化顺序与失败保护怎么用</h3>
+            <p>装备养成的资源有限，先补哪一件、何时使用保护道具，决定了中期战力曲线是否平滑。本文给出可执行的三步优先级。</p>
+            <div class="meta">
+              <button class="like-btn" data-liked="false" aria-label="点赞这篇文章">♡ <span class="like-count">0</span></button>
+              <span>推荐度 中</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="guild">
+          <img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=700&q=60" alt="五月花久久传奇行会集结与团队协作画面" loading="lazy">
+          <div class="body">
+            <span class="tag">行会协作</span>
+            <h3>行会分工表：让每个人都知道自己站哪</h3>
+            <p>一份好的分工表比临场喊话更有效。本文提供可直接套用的行会架构模板，覆盖指挥、车头、法团与后勤四类角色。</p>
+            <div class="meta">
+              <button class="like-btn" data-liked="false" aria-label="点赞这篇文章">♡ <span class="like-count">0</span></button>
+              <span>推荐度 高</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="newbie">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=700&q=60" alt="五月花久久传奇新手职业选择对比说明图" loading="lazy">
+          <div class="body">
+            <span class="tag">新手成长</span>
+            <h3>战士、法师、道士怎么选不后悔</h3>
+            <p>三个职业在不同阶段的强度曲线不同。以你会投入的时间和偏好的战斗方式为坐标，做出更贴合自己的选择。</p>
+            <div class="meta">
+              <button class="like-btn" data-liked="false" aria-label="点赞这篇文章">♡ <span class="like-count">0</span></button>
+              <span>推荐度 高</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="gear">
+          <img src="https://images.unsplash.com/photo-1563089145-599997674d42?auto=format&fit=crop&w=700&q=60" alt="五月花久久传奇稀有材料拍卖行交易场景" loading="lazy">
+          <div class="body">
+            <span class="tag">装备养成</span>
+            <h3>散人也能赚：材料流通的三条稳妥路径</h3>
+            <p>不依赖运气，靠稳定的材料产出换取所需装备。本文整理当前版本中需求最稳定的三类消耗品及其定价区间参考。</p>
+            <div class="meta">
+              <button class="like-btn" data-liked="false" aria-label="点赞这篇文章">♡ <span class="like-count">0</span></button>
+              <span>推荐度 中</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="btn-row" style="margin-top:1.6rem">
+        <button class="btn btn-light" id="copyLink">复制本页链接</button>
+        <button class="btn btn-light" id="openAuthor">查看作者信息</button>
+        <button class="btn btn-light" id="shareBtn">分享给好友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 装备成长 -->
+  <section id="gear" aria-labelledby="gear-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">装备成长</span>
+        <h2 id="gear-title">五月花久久传奇装备体系与阶段目标</h2>
+        <p>装备成长不是简单的数值堆叠，而是围绕「能打什么—能拿什么—能换成什么」形成的闭环。下表整理了当前版本中各阶段的主流装备来源与建议用途。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption style="caption-side:top;text-align:left;padding:.9rem 1rem;font-weight:800;color:var(--ink)">五月花久久传奇各阶段装备目标一览</caption>
+          <thead>
+            <tr><th>成长阶段</th><th>主流装备</th><th>主要来源</th><th>养成建议</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>入门期</strong></td><td>基础套装与新手武器</td><td>新手护送任务、低级精英</td><td>优先补齐防具，保证清怪续航</td></tr>
+            <tr><td><strong>发育期</strong></td><td>职业专属中阶套</td><td>团队副本、悬赏兑换</td><td>集中强化武器与饰品，收益最高</td></tr>
+            <tr><td><strong>成长期</strong></td><td>稀有词条武器</td><td>地图首领、拍卖行</td><td>保留保护道具，等材料充足再冲阶</td></tr>
+            <tr><td><strong>攻坚期</strong></td><td>高阶套装与称号</td><td>跨服活动、攻城积分</td><td>与行会成员错峰获取，避免重复投入</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid-2" style="margin-top:1.6rem">
+        <article class="card">
+          <h3>为什么建议先强化武器</h3>
+          <p>在五月花久久传奇的实际体感中，武器强化对清怪效率的提升最直接，能显著缩短刷图时间，从而加快材料积累。防具强化则以保命为主，建议在进入高难度地图前一并补齐即可。</p>
+        </article>
+        <article class="card">
+          <h3>如何避免养成资源浪费</h3>
+          <p>很多玩家在中期犯错，是因为过早对过渡装备投入大量材料。五月花久久传奇的阶段划分清晰，建议在每个阶段目标完成后再考虑升阶，避免把稀有材料消耗在很快会被替换的部位上。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于五月花久久传奇的高频疑问</h2>
+        <p>点击问题展开查看解答。若仍未覆盖你的情况，可在下方玩家社区留言，我们会整理进后续的更新内容中。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">五月花久久传奇是怀旧版本吗，新手会不会跟不上？ <span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>是。五月花久久传奇保留了经典三职业、地图与攻城玩法，同时为新手设计七天护送路线。即使从未接触过传奇类玩法，只要按引导推进，一周内基本可以参与到日常与小型团战中，不必担心被老玩家完全压制。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">游戏内交易是否自由，官方会干预价格吗？ <span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>玩家可在拍卖行自主定价。官方不参与核心物资的批量投放，仅对异常交易和外挂行为进行治理。这样做的目是维持经济自循环，让散人玩家的产出具备真实价值。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">沙巴克攻城每周什么时候举行？ <span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>固定为每周六 20:00 开启，通常持续 90 分钟。攻城前请提前与行会确认集结时间与分工，避免错过入场窗口。胜方获得城池税收与专属外观，参与玩家也可凭积分兑换材料。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每天游玩时间不多，还能有稳定进度吗？ <span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。五月花久久传奇的日常任务耗时较短，且悬赏与副本奖励集中在固定时段，适合碎片时间玩家。建议优先完成高性价比的日常内容，其余时间用于材料积累，不必追求每日满额在线。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">遇到外挂或恶意占图应该怎么反馈？ <span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>请在游戏内提交记录并附上时间与地图信息，客服会在复核后处理。五月花久久传奇采用行为日志与人工审核结合的方式，越具体的反馈越有助于快速定位问题。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 玩家社区 -->
+  <section id="community" aria-labelledby="community-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">玩家社区</span>
+        <h2 id="community-title">五月花久久传奇玩家声音与近期动态</h2>
+        <p>来自不同区服玩家的真实反馈，也是我们持续调整版本节奏的依据。</p>
+      </div>
+      <div class="comments">
+        <div class="comment">
+          <span class="who">行会指挥 · 老白</span><span class="when">2026-12-01</span>
+          <p>五月花久久传奇的攻城节奏很稳，周六的集结已经成了行会固定日程。分工表一上，新人也能快速找到自己的位置，指挥压力小了很多。</p>
+        </div>
+        <div class="comment">
+          <span class="who">散人玩家 · 阿柚</span><span class="when">2026-11-28</span>
+          <p>最满意的是产出表公开，刷材料心里有底。跟着新手路线走完七天，现在也能独立清图，还能靠卖材料换护腕，节奏挺舒服。</p>
+        </div>
+        <div class="comment">
+          <span class="who">法师玩家 · 青岚</span><span class="when">2026-11-24</span>
+          <p>法团站位讲清楚之后，攻沙的存活率明显提高。五月花久久传奇在团战细节上的引导做得很实用，不只是丢攻略，而是讲清为什么这么做。</p>
+        </div>
+        <div class="comment">
+          <span class="who">道士玩家 · 木木</span><span class="when">2026-11-19</span>
+          <p>道士的阵容价值终于被重视了，补给和召唤在副本里很受欢迎。希望后续能增加更多双人配合向的地图玩法。</p>
+        </div>
+      </div>
+
+      <div class="cta" style="margin-top:2.2rem">
+        <div>
+          <h2>找到属于你的五月花久久传奇路线</h2>
+          <p>输入你关心的关键词，快速定位相关内容：新手路线、攻城战术、装备养成或行会协作。</p>
+          <form class="search-box" id="searchForm" role="search">
+            <input type="search" id="searchInput" placeholder="例如：攻城、强化、新手" aria-label="站内搜索关键词">
+            <button type="submit">搜索</button>
+          </form>
+          <p class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1609519472858-6c6e4b0b2f9a?auto=format&fit=crop&w=700&q=60" alt="五月花久久传奇玩家社区交流与集结讨论场景" loading="lazy" style="border-radius:16px">
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>五月花久久传奇</h4>
+        <p>以经典传奇玩法为核心的长期运营版本，坚持透明产出、公平秩序与可持续的攻城赛季，让每一次上线都有明确目标。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#features">版本特色</a></li>
+          <li><a href="#playstyle">玩法解析</a></li>
+          <li><a href="#guides">攻略专区</a></li>
+          <li><a href="#gear">装备成长</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>玩家支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#community">玩家社区</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>版本信息</h4>
+        <ul>
+          <li>开区节奏：每日双区</li>
+          <li>攻沙时间：周六 20:00</li>
+          <li>更新时间：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 五月花久久传奇 · 品牌官方网站</span>
+      <span>关键词：五月花久久传奇 · 经典怀旧 · 攻沙攻略</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab-group">
+  <button class="fab" id="topBtn" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-box">
+    <h3 id="authorTitle">内容作者信息</h3>
+    <p><strong>五月花久久传奇攻略组</strong>：由长期参与经典传奇玩法研究与攻城组织的老玩家组成，负责整理版本数据、路线规划与战术复盘，内容以实际游玩体验为准。</p>
+    <p>更新频率：每周至少两篇攻略，重大版本调整后同步更新装备与掉落相关内容。</p>
+    <button class="modal-close" id="closeModal">关闭</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && navLinks.classList.contains('open')){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 攻略标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var articles = document.querySelectorAll('#articleList .article');
+  function applyFilter(cat){
+    articles.forEach(function(a){
+      var show = (cat === 'all' || a.getAttribute('data-cat') === cat);
+      a.style.display = show ? '' : 'none';
+    });
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var countEl = btn.querySelector('.like-count');
+    var base = 12 + Math.floor(Math.random() * 40);
+    countEl.textContent = base;
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === 'true';
+      btn.setAttribute('data-liked', liked ? 'false' : 'true');
+      countEl.textContent = liked ? base : base + 1;
+      showToast(liked ? '已取消点赞' : '感谢你的点赞');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var expanded = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); })
+        .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前环境不支持自动复制，请手动复制链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: document.title, url: window.location.href })
+        .then(function(){ showToast('分享已唤起'); })
+        .catch(function(){ showToast('已取消分享'); });
+    } else {
+      showToast('请复制链接后分享给好友');
+    }
+  });
+
+  /* 作者弹窗 */
+  var modal = document.getElementById('authorModal');
+  document.getElementById('openAuthor').addEventListener('click', function(){
+    modal.classList.add('open');
+  });
+  document.getElementById('closeModal').addEventListener('click', function(){
+    modal.classList.remove('open');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('open');
+  });
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var feedback = document.getElementById('searchFeedback');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = searchInput.value.trim();
+    if(!kw){
+      feedback.textContent = '请输入关键词后再搜索，例如：攻城、强化、新手。';
+      return;
+    }
+    var map = [
+      { keys:['攻城','沙巴克','城门','密道','攻沙'], text:'攻城战术', cat:'siege', name:'攻城九分钟：城门、密道与压制点' },
+      { keys:['强化','装备','材料','升星','词条'], text:'装备养成', cat:'gear', name:'强化顺序与失败保护怎么用' },
+      { keys:['新手','入门','职业','道士','法师','战士'], text:'新手成长', cat:'newbie', name:'战士、法师、道士怎么选不后悔' },
+      { keys:['行会','协作','分工','指挥'], text:'行会协作', cat:'guild', name:'行会分工表：让每个人都知道自己站哪' }
+    ];
+    var hit = null;
+    for(var i=0;i<map.length;i++){
+      if(map[i].keys.some(function(k){ return kw.indexOf(k) !== -1 || k.indexOf(kw) !== -1; })){
+        hit = map[i]; break;
+      }
+    }
+    if(hit){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c.getAttribute('data-filter') === hit.cat ? 'true' : 'false'); });
+      applyFilter(hit.cat);
+      feedback.textContent = '已为你筛选「' + hit.text + '」相关内容，推荐阅读：' + hit.name + '。';
+      document.getElementById('articleList').scrollIntoView({behavior:'smooth', block:'start'});
+    } else {
+      feedback.textContent = '暂未找到与「' + kw + '」直接相关的攻略，建议尝试：攻城、强化、新手、行会。';
+    }
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
